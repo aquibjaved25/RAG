@@ -1,0 +1,17 @@
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+python-dotenv
+typesense
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+langchain_huggingface
+langchain_chroma
+langchain-groq
+langchain_openai
+langgraph
